@@ -1,10 +1,12 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0%3AA78BFA%2C100%3A22D3EE&height=220&section=header&text=Shiva%20DS&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20MERN%20Developer%20%7C%20Next.js%20%7C%20TypeScript&descAlignY=58&descSize=18&v=2">
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0%3A7C3AED%2C100%3A0891B2&height=220&section=header&text=Shiva%20DS&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20MERN%20Developer%20%7C%20Next.js%20%7C%20TypeScript&descAlignY=58&descSize=18&v=2">
-  <img alt="Shiva's Header" src="https://capsule-render.vercel.app/api?type=waving&color=0%3A7C3AED%2C100%3A0891B2&height=220&section=header&text=Shiva%20DS&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20MERN%20Developer%20%7C%20Next.js%20%7C%20TypeScript&descAlignY=58&descSize=18&v=2">
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0%3AA78BFA%2C100%3A22D3EE&height=220&section=header&text=Shiva%20DS&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20MERN%20%7C%20Next.js%20%7C%20React%20Native%20%7C%20AWS&descAlignY=58&descSize=18&v=3">
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0%3A7C3AED%2C100%3A0891B2&height=220&section=header&text=Shiva%20DS&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20MERN%20%7C%20Next.js%20%7C%20React%20Native%20%7C%20AWS&descAlignY=58&descSize=18&v=3">
+  <img alt="Shiva's Header" src="https://capsule-render.vercel.app/api?type=waving&color=0%3A7C3AED%2C100%3A0891B2&height=220&section=header&text=Shiva%20DS&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20MERN%20%7C%20Next.js%20%7C%20React%20Native%20%7C%20AWS&descAlignY=58&descSize=18&v=3">
 </picture>
+
+# Hi, I'm Shiva DS — Full-Stack MERN, Next.js & React Native Developer
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+modern+web+applications;Learning+new+technologies;Turning+ideas+into+real+projects;Optimizing+application+latency">
@@ -33,15 +35,16 @@
 ```yaml
 name: Shiva DS
 education: BCA (Bachelor of Computer Applications)
-role: Full-Stack MERN Developer
+role: Full-Stack MERN, Next.js & React Native Developer
 focus:
-  - Frontend: React.js, Next.js (App & Page Router), TypeScript, Tailwind CSS
+  - Frontend & Mobile: React.js, Next.js (App & Page Router), React Native, TypeScript, Tailwind CSS
   - Backend: Node.js, Express.js, Fastify, REST APIs
+  - Cloud & Automation: AWS (EC2, S3), n8n
   - Integrations: Clerk Auth, Razorpay, Cloudinary, Strapi CMS, NeonDB
 mindset: Learn → Build → Share → Improve
 ```
 
-I am a Full-Stack MERN Developer with hands-on experience building scalable web applications. Currently, I'm working as a Software Development Intern at **Vtricks Technologies**, where I engineer scalable web modules, architect reusable UI components, and optimize application latency.
+I am a Full-Stack MERN, Next.js, and React Native Developer with hands-on experience building scalable web and mobile applications, deploying on **AWS (EC2, S3)**, and building workflow automations with **n8n**. Previously, I worked as a Software Development Intern at **Vtricks Technologies**, where I engineered scalable web modules, architected reusable UI components, and optimized application latency.
 
 I enjoy building interactive user interfaces, implementing secure backend APIs, and integrating third-party services like payment gateways and AI capabilities.
 
@@ -56,12 +59,13 @@ I enjoy building interactive user interfaces, implementing secure backend APIs, 
   </a>
 </p>
 
-### 🎨 Frontend Technologies
+### 🎨 Frontend & Mobile Technologies
 <p align="left">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap" />
   </a>
 </p>
+React.js · Next.js · React Native · Tailwind CSS · Bootstrap
 
 ### ⚙️ Backend, Databases & CMS
 <p align="left">
@@ -70,12 +74,13 @@ I enjoy building interactive user interfaces, implementing secure backend APIs, 
   </a>
 </p>
 
-### 🔧 Tools & Developer Utilities
+### ☁️ Cloud, Automation & Developer Utilities
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel" />
+    <img src="https://skillicons.dev/icons?i=aws,git,github,vscode,postman,vercel" />
   </a>
 </p>
+AWS (EC2, S3) · n8n · Git · GitHub · VS Code · Postman · Vercel
 
 ---
 
