@@ -111,20 +111,22 @@ goal:
 
 ## 📁 Featured Projects
 
-### 🍳 Project 01 — Servd (AI-Powered Recipe Platform)
+### 🍳 Project 01 — [Servd (AI-Powered Recipe Platform)](https://github.com/Shiva7784/ai-recipe-platform)
 *An AI-driven recipe generation ecosystem that enables smart pantry scanning and recipe recommendation.*
 - **Features:** Computer-vision pantry scanning, personalized recipe recommendation sub-systems, interactive cooking assistants, and dynamic PDF export features.
 - **Tech Stack:** `Next.js` `NeonDB` `Clerk Auth` `Tailwind CSS` `Strapi CMS`
+- **Links:** [View Code](https://github.com/Shiva7784/ai-recipe-platform) · [Live Demo](https://servd-recipe-ai-platform.vercel.app)
 
 ### 🚜 Project 02 — Farm Connect (Farm Equipment Rental Platform)
 *A robust full-stack marketplace for renting agricultural equipment based on location, categories, and price.*
 - **Features:** End-to-end booking logic, state-managed cart components, production REST API channels, and secure payment handling.
 - **Tech Stack:** `Next.js` `TypeScript` `MongoDB` `Cloudinary` `Razorpay`
 
-### 🎬 Project 03 — AnimeFlix (Anime Streaming Platform)
+### 🎬 Project 03 — [AnimeFlix (Anime Streaming Platform)](https://github.com/Shiva7784/Anime)
 *A complete MERN media streaming platform featuring secure JWT cookie-based authentication.*
 - **Features:** YouTube trailer streams, organized media categorization structures, and a fluid, highly-responsive recommendation UI engine.
 - **Tech Stack:** `React.js` `Node.js` `Express.js` `MongoDB` `JWT` `Tailwind CSS`
+- **Links:** [View Code](https://github.com/Shiva7784/Anime) · [Live Demo](https://anime-stream-online.vercel.app)
 
 ---
 
