@@ -6,8 +6,6 @@
   <img alt="Shiva's Header" src="https://capsule-render.vercel.app/api?type=waving&color=0%3A7C3AED%2C100%3A0891B2&height=220&section=header&text=Shiva%20DS&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20MERN%20%7C%20Next.js%20%7C%20React%20Native%20%7C%20AWS&descAlignY=58&descSize=18&v=3">
 </picture>
 
-# Hi, I'm Shiva DS — Full-Stack MERN, Next.js & React Native Developer
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+modern+web+applications;Learning+new+technologies;Turning+ideas+into+real+projects;Optimizing+application+latency">
   <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=6D28D9&center=true&vCenter=true&width=650&lines=Building+modern+web+applications;Learning+new+technologies;Turning+ideas+into+real+projects;Optimizing+application+latency">
@@ -30,7 +28,7 @@
 
 ---
 
-## 👤 About Me
+## 👋 Hi, I'm Shiva DS
 
 ```yaml
 name: Shiva DS
@@ -117,10 +115,11 @@ goal:
 - **Tech Stack:** `Next.js` `NeonDB` `Clerk Auth` `Tailwind CSS` `Strapi CMS`
 - **Links:** [View Code](https://github.com/Shiva7784/ai-recipe-platform) · [Live Demo](https://servd-recipe-ai-platform.vercel.app)
 
-### 🚜 Project 02 — Farm Connect (Farm Equipment Rental Platform)
+### 🚜 Project 02 — [Farm Connect (Farm Equipment Rental Platform)](https://github.com/Yashwanth1228/Farm-Connect)
 *A robust full-stack marketplace for renting agricultural equipment based on location, categories, and price.*
 - **Features:** End-to-end booking logic, state-managed cart components, production REST API channels, and secure payment handling.
 - **Tech Stack:** `Next.js` `TypeScript` `MongoDB` `Cloudinary` `Razorpay`
+- **Links:** [View Code](https://github.com/Yashwanth1228/Farm-Connect) · [Live Demo](https://farm-connect-ashen.vercel.app)
 
 ### 🎬 Project 03 — [AnimeFlix (Anime Streaming Platform)](https://github.com/Shiva7784/Anime)
 *A complete MERN media streaming platform featuring secure JWT cookie-based authentication.*
