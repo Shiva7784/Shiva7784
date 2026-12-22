@@ -127,9 +127,9 @@ goal:
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api?username=Shiva7784&theme=dark&hide_border=false&include_all_commits=false&count_private=false">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.shion.dev/api?username=Shiva7784&theme=default&hide_border=false&include_all_commits=false&count_private=false">
-    <img alt="Shiva's GitHub Stats" src="https://github-readme-stats.shion.dev/api?username=Shiva7784&theme=default&hide_border=false&include_all_commits=false&count_private=false">
+    <source media="(prefers-color-scheme: dark)" srcset="./stats-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./stats-light.svg">
+    <img alt="Shiva's GitHub Stats" src="./stats-light.svg">
   </picture>
   <br/><br/>
   <picture>
@@ -139,9 +139,9 @@ goal:
   </picture>
   <br/><br/>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=Shiva7784&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=Shiva7784&theme=default&hide_border=false&include_all_commits=false&count_private=false&layout=compact">
-    <img alt="Shiva's Top Languages" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Shiva7784&theme=default&hide_border=false&include_all_commits=false&count_private=false&layout=compact">
+    <source media="(prefers-color-scheme: dark)" srcset="./top-langs-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./top-langs-light.svg">
+    <img alt="Shiva's Top Languages" src="./top-langs-light.svg">
   </picture>
 </div>
 
