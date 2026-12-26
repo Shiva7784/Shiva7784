@@ -40,22 +40,9 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Update GitHub stats and top languages SVGs
-        run: |
-          fetch_svg() {
-            local url="$1"
-            local out="$2"
-            local tmp="${out}.tmp"
-            if curl -sfL --max-time 20 "$url" -o "$tmp" && grep -q "<svg" "$tmp" && ! grep -q "Something went wrong" "$tmp"; then
-              mv "$tmp" "$out"
-            else
-              rm -f "$tmp"
-              echo "Skipping $out update (upstream unavailable or returned error)"
-            fi
-          }
-          fetch_svg "https://github-readme-stats.vercel.app/api?username=Shiva7784&theme=default&hide_border=false&include_all_commits=false&count_private=false" "stats-light.svg"
-          fetch_svg "https://github-readme-stats.vercel.app/api?username=Shiva7784&theme=dark&hide_border=false&include_all_commits=false&count_private=false" "stats-dark.svg"
-          fetch_svg "https://github-readme-stats.vercel.app/api/top-langs/?username=Shiva7784&theme=default&hide_border=false&include_all_commits=false&count_private=false&layout=compact" "top-langs-light.svg"
-          fetch_svg "https://github-readme-stats.vercel.app/api/top-langs/?username=Shiva7784&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" "top-langs-dark.svg"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node update_stats.js
 
       - name: Commit and push changes
         run: |
