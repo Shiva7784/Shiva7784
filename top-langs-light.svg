@@ -9,34 +9,34 @@
   <svg x="25" y="55" width="250" height="8">
     <clipPath id="barClip"><rect width="250" height="8" rx="4" /></clipPath>
     <g clip-path="url(#barClip)">
-      <rect x="0.00" y="0" width="107.15" height="8" fill="#f1e05a" />
-      <rect x="107.15" y="0" width="104.17" height="8" fill="#3178c6" />
-      <rect x="211.32" y="0" width="23.08" height="8" fill="#3572A5" />
-      <rect x="234.40" y="0" width="8.70" height="8" fill="#563d7c" />
-      <rect x="243.10" y="0" width="6.65" height="8" fill="#e34c26" />
-      <rect x="249.75" y="0" width="0.25" height="8" fill="#4F5D95" />
+      <rect x="0.00" y="0" width="106.68" height="8" fill="#f1e05a" />
+      <rect x="106.68" y="0" width="104.83" height="8" fill="#3178c6" />
+      <rect x="211.50" y="0" width="22.97" height="8" fill="#3572A5" />
+      <rect x="234.47" y="0" width="8.68" height="8" fill="#563d7c" />
+      <rect x="243.15" y="0" width="6.63" height="8" fill="#e34c26" />
+      <rect x="249.78" y="0" width="0.25" height="8" fill="#4F5D95" />
     </g>
   </svg>
   
   <g transform="translate(25, 85)">
     <circle cx="5" cy="6" r="5" fill="#f1e05a" />
-    <text x="15" y="10" class="lang-name">JavaScript 42.86%</text>
+    <text x="15" y="10" class="lang-name">JavaScript 42.67%</text>
   </g>
   <g transform="translate(160, 85)">
     <circle cx="5" cy="6" r="5" fill="#3178c6" />
-    <text x="15" y="10" class="lang-name">TypeScript 41.67%</text>
+    <text x="15" y="10" class="lang-name">TypeScript 41.93%</text>
   </g>
   <g transform="translate(25, 110)">
     <circle cx="5" cy="6" r="5" fill="#3572A5" />
-    <text x="15" y="10" class="lang-name">Python 9.23%</text>
+    <text x="15" y="10" class="lang-name">Python 9.19%</text>
   </g>
   <g transform="translate(160, 110)">
     <circle cx="5" cy="6" r="5" fill="#563d7c" />
-    <text x="15" y="10" class="lang-name">CSS 3.48%</text>
+    <text x="15" y="10" class="lang-name">CSS 3.47%</text>
   </g>
   <g transform="translate(25, 135)">
     <circle cx="5" cy="6" r="5" fill="#e34c26" />
-    <text x="15" y="10" class="lang-name">HTML 2.66%</text>
+    <text x="15" y="10" class="lang-name">HTML 2.65%</text>
   </g>
   <g transform="translate(160, 135)">
     <circle cx="5" cy="6" r="5" fill="#4F5D95" />
